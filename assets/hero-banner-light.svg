@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320">
+  <defs>
+    <linearGradient id="grad-left" x1="56" y1="56" x2="278" y2="456" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="grad-right" x1="242" y1="56" x2="456" y2="456" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0B0E13"/>
+    </linearGradient>
+    <linearGradient id="grad-left-sheen" x1="56" y1="98" x2="250" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="grad-right-sheen" x1="250" y1="56" x2="360" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bg-paper" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="60%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="rule-accent" x1="376" y1="0" x2="1152" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.95"/>
+      <stop offset="32%" stop-color="#0284C7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+
+  <g id="bg">
+    <rect width="1280" height="320" fill="url(#bg-paper)"/>
+  </g>
+
+  <g id="cnc-datum-grid">
+    <!-- Subtle CNC datum background grid lines -->
+    <g stroke="#CBD5E1" stroke-width="1" stroke-opacity="0.7">
+      <line x1="0" y1="64" x2="1280" y2="64"/>
+      <line x1="0" y1="160" x2="1280" y2="160" stroke-dasharray="4 8"/>
+      <line x1="0" y1="256" x2="1280" y2="256"/>
+      <line x1="348" y1="0" x2="348" y2="320"/>
+      <line x1="640" y1="0" x2="640" y2="320" stroke-opacity="0.45"/>
+      <line x1="960" y1="0" x2="960" y2="320" stroke-opacity="0.45"/>
+      <line x1="1200" y1="0" x2="1200" y2="320" stroke-opacity="0.45"/>
+    </g>
+
+    <!-- Outer datum frame -->
+    <rect x="20" y="20" width="1240" height="280" fill="none" stroke="#CBD5E1" stroke-width="1.25"/>
+
+    <!-- Top & bottom graduated CNC scale ticks -->
+    <g stroke="#94A3B8" stroke-width="1.2" stroke-opacity="0.85">
+      <line x1="80" y1="20" x2="80" y2="28"/>
+      <line x1="160" y1="20" x2="160" y2="30"/>
+      <line x1="240" y1="20" x2="240" y2="28"/>
+      <line x1="320" y1="20" x2="320" y2="30"/>
+      <line x1="400" y1="20" x2="400" y2="28"/>
+      <line x1="480" y1="20" x2="480" y2="30"/>
+      <line x1="560" y1="20" x2="560" y2="28"/>
+      <line x1="640" y1="20" x2="640" y2="32"/>
+      <line x1="720" y1="20" x2="720" y2="28"/>
+      <line x1="800" y1="20" x2="800" y2="30"/>
+      <line x1="880" y1="20" x2="880" y2="28"/>
+      <line x1="960" y1="20" x2="960" y2="30"/>
+      <line x1="1040" y1="20" x2="1040" y2="28"/>
+      <line x1="1120" y1="20" x2="1120" y2="30"/>
+      <line x1="1200" y1="20" x2="1200" y2="28"/>
+
+      <line x1="80" y1="292" x2="80" y2="300"/>
+      <line x1="160" y1="290" x2="160" y2="300"/>
+      <line x1="240" y1="292" x2="240" y2="300"/>
+      <line x1="320" y1="290" x2="320" y2="300"/>
+      <line x1="400" y1="292" x2="400" y2="300"/>
+      <line x1="480" y1="290" x2="480" y2="300"/>
+      <line x1="560" y1="292" x2="560" y2="300"/>
+      <line x1="640" y1="288" x2="640" y2="300"/>
+      <line x1="720" y1="292" x2="720" y2="300"/>
+      <line x1="800" y1="290" x2="800" y2="300"/>
+      <line x1="880" y1="292" x2="880" y2="300"/>
+      <line x1="960" y1="290" x2="960" y2="300"/>
+      <line x1="1040" y1="292" x2="1040" y2="300"/>
+      <line x1="1120" y1="290" x2="1120" y2="300"/>
+      <line x1="1200" y1="292" x2="1200" y2="300"/>
+    </g>
+
+    <!-- Corner CNC fiducial brackets & micro-pins -->
+    <g fill="none" stroke="#0284C7" stroke-width="1.75" stroke-opacity="0.9">
+      <polyline points="20,38 20,20 38,20"/>
+      <polyline points="1242,20 1260,20 1260,38"/>
+      <polyline points="20,282 20,300 38,300"/>
+      <polyline points="1242,300 1260,300 1260,282"/>
+    </g>
+    <g stroke="#64748B" stroke-width="1.2">
+      <line x1="40" y1="44" x2="52" y2="44"/>
+      <line x1="46" y1="38" x2="46" y2="50"/>
+      <line x1="1228" y1="276" x2="1240" y2="276"/>
+      <line x1="1234" y1="270" x2="1234" y2="282"/>
+    </g>
+    <circle cx="1234" cy="44" r="3" fill="#D97706"/>
+    <circle cx="46" cy="276" r="2.5" fill="#0284C7" fill-opacity="0.8"/>
+  </g>
+
+  <!-- Concept B Split Machined Ingot BL Monogram (exact light-variant vector paths) -->
+  <g transform="translate(76,21.76) scale(0.54)">
+    <g id="ingot-left">
+      <polygon points="98,56 224,56 278,144 278,236 236,236 246,226 246,162 228,144 136,144 136,368 228,368 246,350 246,286 236,276 278,276 278,333 200,456 98,456 56,414 56,98" fill="url(#grad-left)"/>
+      <polygon points="172,176 202,176 216,190 216,220 202,234 172,234" fill="url(#grad-left)"/>
+      <polygon points="172,278 202,278 216,292 216,322 202,336 172,336" fill="url(#grad-left)"/>
+    </g>
+    <g id="ingot-right">
+      <polygon points="242,56 414,56 456,98 456,414 414,456 218,456 274,368 384,368 384,326 320,326 320,144 296,144" fill="url(#grad-right)"/>
+    </g>
+    <g id="chamfer-facets">
+      <polygon points="78,390 78,107 107,78 237.5,78 264,121 264,144 136,144 136,332" fill="url(#grad-left-sheen)"/>
+      <polygon points="98,56 224,56 237.5,78 107,78" fill="#334155"/>
+      <polygon points="56,98 98,56 107,78 78,107" fill="#334155"/>
+      <polygon points="56,98 78,107 78,405 56,414" fill="#334155" fill-opacity="0.82"/>
+      <polygon points="56,414 78,405 107,434 98,456" fill="#1E293B"/>
+      <polygon points="98,456 107,434 214,434 200,456" fill="#0B0E13"/>
+      <polygon points="255.5,78 368,78 320,144 296,144" fill="url(#grad-right-sheen)"/>
+      <polygon points="242,56 414,56 405,78 255.5,78" fill="#334155" fill-opacity="0.78"/>
+      <polygon points="414,56 456,98 434,107 405,78" fill="#1E293B" fill-opacity="0.85"/>
+      <polygon points="456,98 456,414 434,405 434,107" fill="#1E293B"/>
+      <polygon points="456,414 414,456 405,434 434,405" fill="#0B0E13"/>
+      <polygon points="218,456 232,434 405,434 414,456" fill="#0B0E13"/>
+      <polyline points="224,56 278,144 278,236" fill="none" stroke="#334155" stroke-width="1.5" stroke-opacity="0.45"/>
+      <polyline points="278,276 278,333 200,456" fill="none" stroke="#0B0E13" stroke-width="1.5" stroke-opacity="0.55"/>
+      <polyline points="242,56 296,144 320,144 320,326 384,326 384,368 274,368 218,456" fill="none" stroke="#334155" stroke-width="1.25" stroke-opacity="0.32"/>
+    </g>
+    <g id="bl-aperture">
+      <path d="M 136,144 L 228,144 L 246,162 L 246,226 L 236,236 L 278,236 L 278,276 L 236,276 L 246,286 L 246,350 L 228,368 L 136,368 Z M 172,176 L 202,176 L 216,190 L 216,220 L 202,234 L 172,234 Z M 172,278 L 202,278 L 216,292 L 216,322 L 202,336 L 172,336 Z" fill="#F8FAFC" fill-rule="evenodd"/>
+      <path d="M 278,144 L 320,144 L 320,326 L 384,326 L 384,368 L 274,368 L 278,361 L 278,144 Z" fill="#F8FAFC"/>
+    </g>
+    <g id="logic-trace">
+      <path d="M 164,256 L 289,256 L 301,268 L 301,335 L 313,347 L 357,347" fill="none" stroke="#0284C7" stroke-width="5.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+      <circle cx="155" cy="256" r="9.5" fill="#F8FAFC" stroke="#0284C7" stroke-width="4.5"/>
+      <circle cx="366" cy="347" r="9.5" fill="#F8FAFC" stroke="#0284C7" stroke-width="4.5"/>
+      <circle cx="155" cy="256" r="2.2" fill="#38BDF8" fill-opacity="0.45"/>
+      <circle cx="366" cy="347" r="2.2" fill="#38BDF8" fill-opacity="0.45"/>
+    </g>
+    <g id="copper-index-pin">
+      <circle cx="154" cy="347" r="9" fill="#D97706"/>
+      <circle cx="152.2" cy="345.2" r="3" fill="#F59E0B" fill-opacity="0.55"/>
+    </g>
+  </g>
+
+  <!-- Geometric Vector Wordmark (exact paths from billet-logic-lockup.svg, dark anodized ink) -->
+  <g id="wordmark" transform="translate(376,84) scale(1.04,0.95)">
+    <path d="M 0,0 L 50,0 L 60,10 L 60,31 L 52,38 L 62,48 L 62,70 L 52,80 L 0,80 Z M 15,13 L 15,33 L 41,33 L 45,29 L 45,17 L 41,13 Z M 15,45 L 15,67 L 43,67 L 47,63 L 47,49 L 43,45 Z" transform="translate(0,0)" fill="#0B0E13" fill-rule="evenodd"/>
+    <path d="M 0,0 L 18,0 L 18,80 L 0,80 Z" transform="translate(78,0)" fill="#0B0E13" fill-rule="evenodd"/>
+    <path d="M 0,0 L 16,0 L 16,65 L 52,65 L 52,80 L 0,80 Z" transform="translate(112,0)" fill="#0B0E13" fill-rule="evenodd"/>
+    <path d="M 0,0 L 16,0 L 16,65 L 52,65 L 52,80 L 0,80 Z" transform="translate(180,0)" fill="#0B0E13" fill-rule="evenodd"/>
+    <path d="M 0,0 L 54,0 L 54,15 L 16,15 L 16,33 L 46,33 L 46,47 L 16,47 L 16,65 L 54,65 L 54,80 L 0,80 Z" transform="translate(248,0)" fill="#0B0E13" fill-rule="evenodd"/>
+    <path d="M 0,0 L 58,0 L 58,15 L 37,15 L 37,80 L 21,80 L 21,15 L 0,15 Z" transform="translate(318,0)" fill="#0B0E13" fill-rule="evenodd"/>
+    <path d="M 0,0 L 16,0 L 16,65 L 52,65 L 52,80 L 0,80 Z" transform="translate(426,0)" fill="#0B0E13" fill-rule="evenodd"/>
+    <path d="M 10,0 L 54,0 L 64,10 L 64,70 L 54,80 L 10,80 L 0,70 L 0,10 Z M 16,15 L 16,65 L 48,65 L 48,15 Z" transform="translate(494,0)" fill="#0B0E13" fill-rule="evenodd"/>
+    <path d="M 10,0 L 54,0 L 64,10 L 64,25 L 48,25 L 48,15 L 16,15 L 16,65 L 48,65 L 48,48 L 32,48 L 32,35 L 64,35 L 64,70 L 54,80 L 10,80 L 0,70 L 0,10 Z" transform="translate(574,0)" fill="#0B0E13" fill-rule="evenodd"/>
+    <path d="M 0,0 L 18,0 L 18,80 L 0,80 Z" transform="translate(654,0)" fill="#0B0E13" fill-rule="evenodd"/>
+    <path d="M 10,0 L 48,0 L 58,10 L 58,25 L 42,25 L 42,15 L 16,15 L 16,65 L 42,65 L 42,55 L 58,55 L 58,70 L 48,80 L 10,80 L 0,70 L 0,10 Z" transform="translate(688,0)" fill="#0B0E13" fill-rule="evenodd"/>
+  </g>
+
+  <g id="tagline">
+    <line x1="376" y1="181" x2="1152" y2="181" stroke="url(#rule-accent)" stroke-width="2"/>
+    <rect x="376" y="178" width="18" height="6" fill="#0284C7"/>
+    <rect x="400" y="179" width="6" height="4" fill="#D97706"/>
+    <text x="376" y="213" fill="#0284C7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="3.2">MACHINED HARDWARE + AI INTELLIGENCE</text>
+    <text x="376" y="241" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="3.8">FLORIDA PRODUCT INVENTION STUDIO</text>
+  </g>
+</svg>
