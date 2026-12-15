@@ -18,18 +18,18 @@ We build milestone-first systems validated through simulation, automated verific
 
 | Project | Domain | Status & Verification | IP Tier & Availability |
 |---|---|---|---|
-| **CartVault** | Standalone Wi-Fi 6 handheld cartridge archive station (`RP2350B` + `ESP32-C6`, Pure C11) | `v0.5` Software & 12-Stage CI Verified (Pre-Launch) | **Tier 2** — Proprietary hardware schematics, KiCad, and CAD kept private; independent preservation tool |
+| **CartVault** | Standalone Wi-Fi 6 handheld cartridge archive station (`RP2350B` + `ESP32-C6`, Pure C11) | `v0.5` Software & 12-Stage CI Verified (Pre-Launch) | **Tier 2** — Proprietary hardware schematics, KiCad, and CAD kept private; independent preservation tool (non-affiliated; FCC `47 CFR § 2.803` pre-authorization R&D) |
 | **Secure AI Encryption Lab** | Network encryption, private AI HTTPS hardening, and supply-chain verification | Milestone-first verified, zero external `pip` dependencies | **Tier 1** — Open-Source Flagship (`Apache-2.0` + `NOTICE`) |
-| **Sinebar** | Stealth precision hardware R&D project | Active internal engineering | **Tier 2** — Pre-Launch; internal architecture kept private prior to launch |
+| **Sinebar** | Stealth precision hardware R&D project (`Target 0.005mm Reference Class (R&D)`) | Active internal engineering | **Tier 2 · Proprietary Pre-Launch R&D** — Internal architecture kept private prior to launch |
 
 ---
 
 ## Open-Core IP & Licensing Policy
 
-Billet Logic separates public developer/security tooling from patent-pending and commercial hardware IP:
+Billet Logic separates public developer/security tooling from proprietary pre-launch R&D and commercial hardware IP:
 
 - **Tier 1 — Public Showcase & Utilities:** Standalone utilities, simulators, defensive security labs, and portfolio tools are eligible for public GitHub release after passing full-history secret, path, and hygiene audits.
-- **Tier 2 — Private Commercial & Patentable Core:** Flagship hardware schematics/PCBs, mechanical CAD, proprietary firmware, and pre-launch R&D stay strictly private until provisional patent filing or explicit launch release.
+- **Tier 2 — Private Commercial & Proprietary Pre-Launch R&D:** Flagship hardware schematics/PCBs, mechanical CAD, proprietary firmware, and pre-launch R&D stay strictly private prior to any patent filing or explicit launch release.
 - **Tier 3 — Experimental / Untested Hardware:** Early electronics, battery, motor, or mains-voltage prototypes are never published without prominent safety warnings (`UNTESTED PROTOTYPE — DO NOT BUILD YET`).
 
 ### Smart-Split Licensing Defaults
