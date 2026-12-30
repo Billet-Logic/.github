@@ -16,11 +16,11 @@ Billet Logic is an independent **AI & hardware product invention studio** based 
 
 We build milestone-first systems validated through simulation, automated verification, and physical bench testing:
 
-| Project | Domain | Status & Verification | IP Tier & Availability |
-|---|---|---|---|
-| **CartVault** | Standalone Wi-Fi 6 handheld cartridge archive station (`RP2350B` + `ESP32-C6`, Pure C11) | `v0.5` Software & 12-Stage CI Verified (Pre-Launch) | **Tier 2** — Proprietary hardware schematics, KiCad, and CAD kept private; independent preservation tool (non-affiliated; FCC `47 CFR § 2.803` pre-authorization R&D) |
-| **Secure AI Encryption Lab** | Network encryption, private AI HTTPS hardening, and supply-chain verification | Milestone-first verified, zero external `pip` dependencies | **Tier 1** — Open-Source Flagship (`Apache-2.0` + `NOTICE`) |
-| **Sinebar** | Stealth precision hardware R&D project (`Target 0.005mm Reference Class (R&D)`) | Active internal engineering | **Tier 2 · Proprietary Pre-Launch R&D** — Internal architecture kept private prior to launch |
+| Build | Project | Domain | Status & Verification | IP Tier & Availability |
+|---|---|---|---|---|
+| **`BUILD_01`** | **Secure AI Encryption Lab** | Network encryption, private AI HTTPS hardening, and software supply-chain verification | `v1.0` Open Source · 10 automated checks, zero external `pip` dependencies | **Tier 1** — Open-Source Flagship (`Apache-2.0` + `NOTICE`) |
+| **`BUILD_02`** | **Sinebar** | Pocket instrument concept exploring radio signals and infrared | Handheld Concept · Pre-Launch R&D (design teaser only; details private until launch) | **Tier 2 · Proprietary Pre-Launch R&D** — Internal architecture kept private prior to launch |
+| **`BUILD_03`** | **Billet Logic CartVault** | Desktop cartridge archive dock with dual-read verification (`RP2350B` + `ESP32-C6`, Pure C11, Wi-Fi 6) | `v0.6.1` Software Verified · 12-Stage CI Verified (Pre-Launch) | **Tier 2** — Hardware schematics, KiCad, and CAD kept private; independent preservation tool (not affiliated with, endorsed by, or sponsored by any console maker, game publisher, or third-party cartridge storage accessory brand; FCC `47 CFR § 2.803` pre-authorization R&D prototype, not offered for sale or lease) |
 
 ---
 
@@ -53,3 +53,7 @@ Founded by **Jean** (`@jeaniususa`).
 | **Engineering & OSS** | `dev@billetlogic.com` | Technical collaboration & developer outreach |
 | **Press & Media** | `press@billetlogic.com` | Media kit & editorial inquiries |
 | **Security Disclosure** | `security@billetlogic.com` | Private vulnerability reporting (see [`SECURITY.md`](../SECURITY.md)) |
+
+---
+
+Copyright &copy; 2026–2027 Billet Logic. All Rights Reserved.
