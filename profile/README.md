@@ -53,13 +53,20 @@ Billet Logic separates public developer/security tooling from proprietary pre-la
 
 ## Founder & Verified Channels
 
-Founded by **Jean** (`@jeaniususa`).
+Founded by **Jean** (`@jeaniususa`) · **Tampa Bay, Florida, USA**.
 
 | Channel | Handle / Address | Purpose |
 |---|---|---|
 | **Studio Website** | [`https://billetlogic.com`](https://billetlogic.com) | Official Billet Logic product studio |
 | **Organization GitHub** | [`https://github.com/Billet-Logic`](https://github.com/Billet-Logic) | Public open-core releases & security baselines |
 | **Founder GitHub** | [`https://github.com/jeaniususa`](https://github.com/jeaniususa) | Founder profile (`Jean`) |
+| **LinkedIn** | [`linkedin.com/company/billetlogic`](https://www.linkedin.com/company/billetlogic) | Enterprise, Forward-Deployed AI & studio updates |
+| **X (Twitter)** | [`x.com/billetlogic`](https://x.com/billetlogic) | Engineering logs, security research & launches |
+| **YouTube** | [`youtube.com/@billetlogic`](https://www.youtube.com/@billetlogic) | Workbench prototypes, teardowns & visual explainers |
+| **TikTok** | [`tiktok.com/@billetlogic`](https://www.tiktok.com/@billetlogic) | Short-form hardware & AI engineering devlogs |
+| **Instagram** | [`instagram.com/billetlogic`](https://www.instagram.com/billetlogic/) | Prototype reels & studio hardware builds |
+| **Threads** | [`threads.com/@billetlogic`](https://www.threads.com/@billetlogic) | Bench notes & firmware devlogs |
+| **Facebook** | [`facebook.com/billetlogic`](https://www.facebook.com/billetlogic) | Studio video explainers & updates |
 | **General Inquiries** | `hello@billetlogic.com` | Partnerships, studio & product inquiries |
 | **Engineering & OSS** | `dev@billetlogic.com` | Technical collaboration & developer outreach |
 | **Press & Media** | `press@billetlogic.com` | Media kit & editorial inquiries |
