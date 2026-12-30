@@ -18,9 +18,20 @@ We build milestone-first systems validated through simulation, automated verific
 
 | Build | Project | Domain | Status & Verification | IP Tier & Availability |
 |---|---|---|---|---|
-| **`BUILD_01`** | **Secure AI Encryption Lab** | Network encryption, private AI HTTPS hardening, and software supply-chain verification | `v1.0` Open Source · 10 automated checks, zero external `pip` dependencies | **Tier 1** — Open-Source Flagship (`Apache-2.0` + `NOTICE`) |
-| **`BUILD_02`** | **Sinebar** | Pocket instrument concept exploring radio signals and infrared | Handheld Concept · Pre-Launch R&D (design teaser only; details private until launch) | **Tier 2 · Proprietary Pre-Launch R&D** — Internal architecture kept private prior to launch |
-| **`BUILD_03`** | **Billet Logic CartVault** | Desktop cartridge archive dock with dual-read verification (`RP2350B` + `ESP32-C6`, Pure C11, Wi-Fi 6) | `v0.6.1` Software Verified · 12-Stage CI Verified (Pre-Launch) | **Tier 2** — Hardware schematics, KiCad, and CAD kept private; independent preservation tool (not affiliated with, endorsed by, or sponsored by any console maker, game publisher, or third-party cartridge storage accessory brand; FCC `47 CFR § 2.803` pre-authorization R&D prototype, not offered for sale or lease) |
+| **`BUILD_01`** | [**Secure AI Encryption Lab**](https://billetlogic.com/project/secure-ai-lab) | Network encryption, private AI HTTPS hardening, and software supply-chain verification | `v1.0` Open Source · 10 automated checks, zero external `pip` dependencies | **Tier 1** — Open-Source Flagship (`Apache-2.0` + `NOTICE`) |
+| **`BUILD_02`** | [**Sinebar**](https://billetlogic.com/project/sinebar) | Pocket instrument concept exploring radio signals and infrared | Handheld Concept · Pre-Launch R&D (design teaser only; details private until launch) | **Tier 2 · Proprietary Pre-Launch R&D** — Internal architecture kept private prior to launch |
+| **`BUILD_03`** | [**Billet Logic CartVault**](https://billetlogic.com/project/cartvault) | Desktop cartridge archive dock with dual-read verification (`RP2350B` + `ESP32-C6`, Pure C11, Wi-Fi 6) | `v0.6.1` Software Verified · 12-Stage CI Verified (Pre-Launch) | **Tier 2** — Hardware schematics, KiCad, and CAD kept private; independent preservation tool (not affiliated with, endorsed by, or sponsored by any console maker, game publisher, or third-party cartridge storage accessory brand; FCC `47 CFR § 2.803` pre-authorization R&D prototype, not offered for sale or lease) |
+
+---
+
+## Engineering & Public-Sector Briefings
+
+| Briefing | URL | Focus |
+|---|---|---|
+| **Forward-Deployed AI Engineering** | [`billetlogic.com/capabilities/forward-deployed-ai`](https://billetlogic.com/capabilities/forward-deployed-ai) | Embedded systems engineering, deterministic AI workflows, and milestone-first prototyping |
+| **Private & Zero-Leak AI Security** | [`billetlogic.com/capabilities/private-ai-security`](https://billetlogic.com/capabilities/private-ai-security) | Offline PKI/CA, TLS 1.3 private inference endpoints, encrypted DNS, and supply-chain verification |
+| **Embedded Hardware & Edge Systems** | [`billetlogic.com/capabilities/embedded-hardware-ai`](https://billetlogic.com/capabilities/embedded-hardware-ai) | Dual-MCU (`RP2350B` + `ESP32-C6`) architecture, pure C11 deterministic firmware, and 12-stage CI |
+| **Gov, Enterprise & R&D Readiness** | [`billetlogic.com/government-enterprise`](https://billetlogic.com/government-enterprise) | Institutional due-diligence dossier, technical NAICS domains, and [`/llms.txt`](https://billetlogic.com/llms.txt) machine briefing |
 
 ---
 
